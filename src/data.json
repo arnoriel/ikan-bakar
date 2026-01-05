@@ -1,0 +1,12 @@
+{
+  "menu": [
+    { "id": 1, "name": "Ikan Gurame Bakar", "price": 120000, "category": "Ikan Tawar", "desc": "Gurame fresh 500-600gr dengan bumbu rahasia yang meresap sempurna.", "image": "https://images.unsplash.com/photo-1580476262798-bddd9f4b7369?auto=format&fit=crop&q=80" },
+    { "id": 2, "name": "Baronang Jumbo", "price": 145000, "category": "Ikan Laut", "desc": "Baronang 8 Ons dengan sensasi manis gurih dan perasan jeruk limo.", "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&q=80" },
+    { "id": 3, "name": "Paket Rasa Sultan", "price": 320000, "category": "Paket", "desc": "Porsi 5 orang: Kakap Merah, Cumi, Gurame, Nasi, dan Juice.", "image": "https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&q=80" },
+    { "id": 4, "name": "Kepiting Saos Padang", "price": 160000, "category": "Seafood", "desc": "Kepiting jumbo 7 Ons dengan bumbu Padang otentik.", "image": "https://i.ytimg.com/vi/jNsQJocwRhU/maxresdefault.jpg" },
+    { "id": 5, "name": "Iga Bakar Premium", "price": 62000, "category": "Daging", "desc": "Short Ribs Australia dengan bumbu bakar karamelisasi.", "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80" },
+    { "id": 6, "name": "Cumi Goreng Tepung", "price": 45000, "category": "Seafood", "desc": "Cumi segar dibalut tepung krispi dengan pilihan saos spesial.", "image": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&q=80" },
+    { "id": 7, "name": "Ikan Nila Bakar", "price": 65000, "category": "Ikan Tawar", "desc": "Nila segar 400gr dibakar dengan bumbu kecap rahasia.", "image": "https://images.unsplash.com/photo-1599084993091-1cb5c0721cc6?auto=format&fit=crop&q=80" },
+    { "id": 8, "name": "Paket Bancakan Seafood", "price": 240000, "category": "Paket", "desc": "Porsi 6 orang: Kepiting, Udang, Kerang, Cumi, dan 6 Nasi.", "image": "https://i.gojekapi.com/darkroom/gofood-indonesia/v2/images/uploads/bf0e34fa-ff00-439e-9330-002c8cf2c4ed_a7006a4c-40af-4711-8caa-1645b9a4d9a8_Go-Biz_20200307_182018.jpeg" }
+  ]
+}
